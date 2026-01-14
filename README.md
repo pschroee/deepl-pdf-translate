@@ -7,6 +7,7 @@ CLI tool to translate PDF documents using the DeepL API.
 ### Global install (recommended)
 
 ```bash
+chmod +x install.sh
 ./install.sh
 ```
 
