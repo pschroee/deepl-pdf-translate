@@ -13,6 +13,7 @@ CLI tool to translate PDF documents using the DeepL API.
 This will:
 1. Install [UV](https://docs.astral.sh/uv/) if not present
 2. Install `deepl-pdf` globally via `uv tool install`
+3. Optionally configure your API key
 
 ### Manual install
 
@@ -35,12 +36,47 @@ uv tool uninstall deepl-pdf
 
 ## Configuration
 
-Create a `.env` file (see `.env.example`):
+The API key can be configured in three ways (in order of priority):
+
+### 1. Command line argument
+
+```bash
+deepl-pdf document.pdf --token "your-api-key"
+```
+
+### 2. Project-local `.env` file
+
+Create a `.env` file in your project directory (see `.env.example`):
 
 ```bash
 DEEPL_AUTH_KEY=your-api-key-here
 DEEPL_BASE_URL=https://api-free.deepl.com  # optional
 ```
+
+### 3. Shell environment (permanent)
+
+Add to your `~/.zshrc` or `~/.bashrc`:
+
+```bash
+# DeepL PDF Translator
+export DEEPL_AUTH_KEY="your-api-key-here"
+
+# Only needed for Pro API (Free API is default)
+# export DEEPL_BASE_URL="https://api.deepl.com"
+```
+
+Then reload your shell:
+
+```bash
+source ~/.zshrc  # or ~/.bashrc
+```
+
+### API URLs
+
+| Plan | URL |
+|------|-----|
+| Free | `https://api-free.deepl.com` (default) |
+| Pro | `https://api.deepl.com` |
 
 ## Usage
 
