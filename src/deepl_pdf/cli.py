@@ -43,9 +43,9 @@ def translate(
         typer.Option(
             "--target-lang",
             "-t",
-            help="Target language code (e.g., DE, EN-US, FR).",
+            help="Target language code (e.g., DE, EN-US, FR). Defaults to DE.",
         ),
-    ],
+    ] = "DE",
     source_lang: Annotated[
         Optional[str],
         typer.Option(
