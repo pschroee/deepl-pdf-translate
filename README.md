@@ -35,6 +35,16 @@ uv run deepl-pdf --help
 uv tool uninstall deepl-pdf
 ```
 
+## DeepL API Key
+
+To use this tool, you need a DeepL API key:
+
+1. **Create a free account**: [DeepL Pro Developer](https://www.deepl.com/en/pro#developer)
+   - Select "DeepL API Free" for 500,000 characters/month
+   - Credit/debit card required for verification (no charges for Free plan)
+
+2. **Get your API key**: [DeepL Account Keys](https://www.deepl.com/en/your-account/keys)
+
 ## Configuration
 
 The API key can be configured in three ways (in order of priority):
